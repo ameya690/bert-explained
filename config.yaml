@@ -1,0 +1,6 @@
+model_name: bert-base-uncased
+max_seq_length: 128
+batch_size: 16
+learning_rate: 3e-5
+num_train_epochs: 3
+evaluation_strategy: epoch
